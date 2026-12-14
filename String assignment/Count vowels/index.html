@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operation on string in Javascript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Full-Width Dark Header -->
+  <header class="top-banner">
+    <h1>Operation on string in Javascript</h1>
+  </header>
+
+  <main class="container">
+    <!-- Textarea Input -->
+    <div class="row center">
+      <textarea id="inputpara" placeholder="Add paragraph here"></textarea>
+    </div>
+
+    <!-- Pill Result Box -->
+    <div class="row center">
+      <div id="result" class="result-pill">Result</div>
+    </div>
+
+    <!-- All 12 Assignment Buttons + Extra Slide Buttons -->
+    <div class="button-grid">
+      <!-- Q1 -->
+      <div class="col">
+        <button onclick="countVowels()">Check Vowels</button>
+      </div>
+      <!-- Q2 -->
+      <div class="col">
+        <button onclick="checkPalindrome()">Check palindrome</button>
+      </div>
+      <!-- Q3 -->
+      <div class="col">
+        <button onclick="extractFirstWord()">Extract First Word</button>
+      </div>
+      <!-- Q4 -->
+      <div class="col">
+        <button onclick="replaceSpacesWithHyphen()">Replace all spaces with hyphens</button>
+      </div>
+      <!-- Q5 -->
+      <div class="col">
+        <button onclick="splitIntoWords()">Split into array of words</button>
+      </div>
+      <!-- Q6 -->
+      <div class="col">
+        <button onclick="toTitleCase()">Title Case (Each Word)</button>
+      </div>
+
+      <!-- Q7 -->
+      <div class="col">
+        <button onclick="reverseCharacters()">Reverse the characters</button>
+      </div>
+      <!-- Q8 -->
+      <div class="col">
+        <button onclick="countCharacterOccurrence()">Count specific character</button>
+      </div>
+      <!-- Q9 -->
+      <div class="col">
+        <button onclick="removeNonAlphanumeric()">Remove non-alphanumeric</button>
+      </div>
+      <!-- Q10 -->
+      <div class="col">
+        <button onclick="checkStartEndSame()">Starts & ends same char</button>
+      </div>
+      <!-- Q11 -->
+      <div class="col">
+        <button onclick="toCapitalize()">Capitalise</button>
+      </div>
+      <!-- Q12 -->
+      <div class="col">
+        <button onclick="toSmallCase()">Convert to small case</button>
+      </div>
+
+      <!-- Bonus Buttons from Teacher's First Two Slides -->
+      <div class="col">
+        <button onclick="countConsonants()">Check consonents</button>
+      </div>
+      <div class="col">
+        <button onclick="countSpaces()">Count spaces</button>
+      </div>
+      <div class="col">
+        <button onclick="countLines()">Count new lines</button>
+      </div>
+      <div class="col">
+        <button onclick="sortWords()">Sort the words</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
