@@ -1,0 +1,127 @@
+:root {
+  --bg-color: #121212;
+  --calc-bg: #1e1e24;
+  --display-bg: #15151a;
+  --btn-bg: #2b2b36;
+  --btn-hover: #383846;
+  --operator-bg: #ff9f0a;
+  --operator-hover: #ffb340;
+  --action-bg: #3a3a4a;
+  --action-hover: #4a4a5e;
+  --text-main: #ffffff;
+  --text-secondary: #a0a0b0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.calculator {
+  background-color: var(--calc-bg);
+  width: 100%;
+  max-width: 360px;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+  background-color: var(--display-bg);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.previous-operand {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  min-height: 1.2rem;
+}
+
+.current-operand {
+  color: var(--text-main);
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 16px;
+  font-size: 1.35rem;
+  font-weight: 500;
+  padding: 18px 0;
+  cursor: pointer;
+  background-color: var(--btn-bg);
+  color: var(--text-main);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+button:hover {
+  background-color: var(--btn-hover);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.span-two {
+  grid-column: span 2;
+}
+
+.btn-action {
+  background-color: var(--action-bg);
+  color: #64d2ff;
+}
+
+.btn-action:hover {
+  background-color: var(--action-hover);
+}
+
+.btn-operator {
+  background-color: var(--operator-bg);
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.btn-operator:hover {
+  background-color: var(--operator-hover);
+}
+
+@media (max-width: 380px) {
+  .calculator {
+    padding: 15px;
+  }
+  button {
+    padding: 15px 0;
+    font-size: 1.2rem;
+  }
+  .current-operand {
+    font-size: 2rem;
+  }
+}
