@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Checker</title>
+</head>
+<body>
+  <h2>Number Checker</h2>
+  <label for="numInput">Enter a number: </label>
+  <input type="number" id="numInput" placeholder="e.g. -3">
+  <button onclick="checkNumber()">Check</button>
+
+  <p id="result"></p>
+
+  <script>
+    function checkNumber() {
+      const input = document.getElementById("numInput").value;
+      const resultText = document.getElementById("result");
+
+      if (input === "") {
+        resultText.textContent = "Please enter a valid number.";
+        return;
+      }
+
+      const number = Number(input);
+
+      if (number > 0) {
+        resultText.textContent = "The number is positive.";
+      } else if (number < 0) {
+        resultText.textContent = "The number is negative.";
+      } else {
+        resultText.textContent = "The number is zero.";
+      }
+    }
+  </script>
+</body>
+</html>

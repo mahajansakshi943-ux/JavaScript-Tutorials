@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiplication Table</title>
+</head>
+<body>
+  <h2>Multiplication Table</h2>
+  <label for="numInput">Enter a number: </label>
+  <input type="number" id="numInput" placeholder="e.g. 3">
+  <button onclick="generateTable()">Generate</button>
+
+  <pre id="result"></pre>
+
+  <script>
+    function generateTable() {
+      const input = document.getElementById("numInput").value;
+      const resultBox = document.getElementById("result");
+
+      if (input === "") {
+        resultBox.textContent = "Please enter a valid number.";
+        return;
+      }
+
+      const number = Number(input);
+      let output = "";
+
+      for (let i = 1; i <= 10; i++) {
+        output += `${number} x ${i} = ${number * i}\n`;
+      }
+
+      resultBox.textContent = output;
+    }
+  </script>
+</body>
+</html>
