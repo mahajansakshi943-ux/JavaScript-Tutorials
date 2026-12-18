@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Student Marks Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="marks-card">
+    <h2>2. Student Marks Calculator</h2>
+
+    <div class="input-group">
+      <input type="number" id="markInput" placeholder="Enter a mark" />
+      <button id="addBtn" class="btn">Add Mark</button>
+      <button id="calcBtn" class="btn">Calculate</button>
+      <button id="resetBtn" class="btn">Reset</button>
+    </div>
+
+    <div id="marksPreview" class="marks-preview"></div>
+
+    <div id="resultSection" class="result-section">
+      <p id="totalMarks"></p>
+      <p id="averageMarks"></p>
+      <p id="highestMark"></p>
+      <p id="lowestMark"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

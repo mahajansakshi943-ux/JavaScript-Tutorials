@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Even and Odd Number Filter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>4. Even and Odd Number Filter</h2>
+
+    <!-- Input Row -->
+    <div class="input-row">
+      <input type="number" id="numberInput" placeholder="Enter a whole number" />
+      <button id="addBtn" class="btn btn-blue">Add Number</button>
+    </div>
+
+    <!-- Validation Error Message -->
+    <p id="errorMsg" class="error-msg"></p>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button id="evenBtn" class="btn btn-green">Show Even</button>
+      <button id="oddBtn" class="btn btn-yellow">Show Odd</button>
+      <button id="clearBtn" class="btn btn-red">Clear</button>
+    </div>
+
+    <!-- Original Array Box -->
+    <div class="array-box box-blue">
+      <div class="box-header header-blue">Original Array</div>
+      <div id="originalList" class="pills-container"></div>
+    </div>
+
+    <!-- Even and Odd Side-by-Side Boxes -->
+    <div class="split-boxes">
+      <div class="array-box box-green">
+        <div class="box-header header-green">Even Numbers</div>
+        <div id="evenList" class="pills-container"></div>
+      </div>
+
+      <div class="array-box box-yellow">
+        <div class="box-header header-yellow">Odd Numbers</div>
+        <div id="oddList" class="pills-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

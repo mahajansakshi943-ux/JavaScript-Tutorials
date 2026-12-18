@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Print Even Numbers</title>
+</head>
+<body>
+  <h2>Even Numbers from 1 to 20</h2>
+  <p id="output"></p>
+
+  <script>
+    let evenNumbers = [];
+
+    for (let i = 1; i <= 20; i++) {
+      if (i % 2 === 0) {
+        evenNumbers.push(i);
+      }
+    }
+
+    document.getElementById("output").textContent = evenNumbers.join(", ");
+  </script>
+</body>
+</html>
