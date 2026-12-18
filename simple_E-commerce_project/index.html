@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Ecommerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  </head>
+  <body class="bg-dark">
+    <header class="display-3 text-danger text-center">Simple E-Commerce</header>
+    <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="./index.html">B104+B106</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./aboutUs.html">About Us</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="./contactUs.html">Contact Us</a>
+        </li>
+        
+      </ul>
+      <div class="d-flex" role="search">
+        <a class="btn btn-outline-success" href="./cart.html">Cart 
+            <span class="badge text-bg-danger" id="cartLength">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+  <div class="container py-5 ">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+
+                <div class="card border-0 shadow rounded-4 bg-secondary">
+                    <div class="card-body p-4 p-md-5">
+
+                        <h3 class="text-center fw-bold mb-2">
+                            Add New Product
+                        </h3>
+
+                        <p class="text-center text-muted mb-4">
+                            Enter product details below
+                        </p>
+
+                            <!-- Title -->
+                            <div class="mb-3">
+                                <label for="title" class="form-label fw-semibold">
+                                    Product Title
+                                </label>
+                                <input
+                                    type="text"
+                                    class="form-control form-control-lg"
+                                    id="title"
+                                    placeholder="Enter product title"
+                                    required
+                                >
+                            </div>
+                           
+                            <!-- Category -->
+                            <div class="mb-3">
+                                <label for="category" class="form-label fw-semibold">
+                                    Category
+                                </label>
+                                <select
+                                    class="form-select form-select-lg"
+                                    id="category"
+                                    required
+                                >
+                                    <option value="">Select Category</option>
+                                    <option value="Electronics">Electronics</option>
+                                    <option value="Clothing">Clothing</option>
+                                    <option value="Books">Books</option>
+                                    <option value="Furniture">Furniture</option>
+                                    <option value="Grocery">Grocery</option>
+                                </select>
+                            </div>
+
+                            <!-- Price and Quantity -->
+                            <div class="row">
+                                <div class="col-12 col-sm-6 mb-3">
+                                    <label for="price" class="form-label fw-semibold">
+                                        Price (₹)
+                                    </label>
+                                    <input
+                                        type="number"
+                                        class="form-control form-control-lg"
+                                        id="price"
+                                        placeholder="Enter price"
+                                        min="0"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="col-12 col-sm-6 mb-3">
+                                    <label for="quantity" class="form-label fw-semibold">
+                                        Quantity
+                                    </label>
+                                    <input
+                                        type="number"
+                                        class="form-control form-control-lg"
+                                        id="quantity"
+                                        placeholder="Enter quantity"
+                                        min="1"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <!-- Buttons -->
+                            <div class="d-grid gap-2 mt-4">
+                                <button class="btn btn-primary btn-lg" 
+                                    id="add-and-update"
+                                >
+                                    Add New Product
+                                </button>
+                                <button type="button" class="btn btn-outline-light" onclick="clearForm()">
+                                    Clear Form
+                                </button>
+
+                                
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<!-- Replace the <div class="container"> right above #renderProducts with this -->
+<div class="container mb-5">
+    <div class="row g-2 mb-4">
+        <div class="col-md-6">
+            <input
+                type="text"
+                id="searchInput"
+                class="form-control bg-dark text-light border-secondary"
+                 data-bs-theme="dark"
+                placeholder="Search products by title..."
+                oninput="renderProducts()"
+            >
+        </div>
+        <div class="col-md-6">
+            <select
+                id="filterCategory"
+                class="form-select bg-dark text-light border-secondary"
+                onchange="renderProducts()"
+            >
+                <option value="All">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Books">Books</option>
+                <option value="Furniture">Furniture</option>
+                <option value="Grocery">Grocery</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="row" id="renderProducts"></div>
+    </div>
+
+
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>
